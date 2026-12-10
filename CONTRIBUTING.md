@@ -50,7 +50,10 @@ We prefer to discuss proposals before accepting them into the codebase.
 Open an issue with as much detail and background as possible to make your case.
 Small proposals can come in directly as PRs, but it's generally better to discuss before starting work.
 
-Any contributions you make will be under the GNU General Public License v3.0
+Any contributions you make will be under the Apache License, Version 2.0. Every commit must be
+signed off under the [Developer Certificate of Origin](https://developercertificate.org/)
+(`git commit -s`); see the Trade Commons
+[contributing guide](https://github.com/trade-commons/.github/blob/main/CONTRIBUTING.md).
 
 ### Posting PRs
 

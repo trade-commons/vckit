@@ -9,7 +9,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "Apache-2.0",
   "dependencies": {
     "@uncefact/vckit-core-types": "^1.0.0",
     "@uncefact/vckit-renderer": "^1.0.0",

@@ -117,4 +117,4 @@ $ npm uninstall qrcode.react @types/qrcode.react
 
 ## License
 
-GPL-3.0
+Apache-2.0

@@ -21,7 +21,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "Apache-2.0",
   "dependencies": {
     "@uncefact/vckit-core-types": "workspace:1.0.0",
     "multiformats": "^13.1.0"
