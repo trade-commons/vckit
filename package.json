@@ -101,7 +101,8 @@
     "loader-utils@<1.0.0": "^1.4.2",
     "loader-utils@^2.0.0": "^2.0.4",
     "ejs": "^3.1.10",
-    "proxy-addr": "~2.0.8"
+    "proxy-addr": "~2.0.8",
+    "body-parser@1": "~1.20.9"
   },
   "engines": {
     "node": ">=22"
